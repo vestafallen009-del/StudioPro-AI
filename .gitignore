@@ -1,0 +1,33 @@
+
+# Node.js
+node_modules/
+dist/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated outputs
+output/*
+!output/.gitkeep
+
+# Local files
+.DS_Store
+Thumbs.db
+*.log
+
+# Local IDE settings
+.vscode/
+.idea/
+
+# Fonts
+assets/fonts/*.ttf

@@ -1,0 +1,6 @@
+fastapi>=0.115,<1
+uvicorn>=0.32,<1
+python-multipart>=0.0.18
+Pillow>=11,<14
+arabic-reshaper>=3,<4
+python-bidi>=0.5,<1
